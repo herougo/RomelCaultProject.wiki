@@ -2,4 +2,3 @@ Welcome to the RomelCaultProject wiki!
 
 - [To Do](https://github.com/herougo/RomelCaultProject/wiki/To-Do)
 - [Possible Tasks](https://github.com/herougo/RomelCaultProject/wiki/Possible-Tasks)
-- [Interview Questions and Answers](https://github.com/herougo/KnowledgeRepository/wiki/Interview-Questions-and-Answers)
