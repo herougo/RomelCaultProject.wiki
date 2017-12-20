@@ -1,1 +1,44 @@
-(empty)
+- models
+  - squeezenet, u-net, vggnet, deep q learning
+- datasets
+  - mnist, cifar10, cifar100
+- Flask
+  - (3h) system which can display images which can be clicked on and send the click information back to the python code
+- image utils
+  - (10m) mp4 video file path to iterable of images
+  - (5m) display an image with 1 or 3 colour channels using pyplot
+- various
+  - (1-3h) plot Matplotlib live
+- nltk utils
+  - (1h) is_synonym(word1, word2)
+  - (30m) is_a(word1, word2) # ie "dog" is a "animal"
+  - (?h) migrate corpus datasets
+- evaluation metrics
+  - (10m) categorical accuracy of 1 output
+
+Henri
+- (?h) migrate from reusable.py, toreuse.py
+  - get_closest_points, DataSet, HyperparameterSearcher, 
+  - myconcat, myshuffle, myshape, mysample, mysplit, myadd, myminus
+  - messy_get_item, fix_keras_shape, stream_len, fake_data
+  - to_one_hot
+- (5m) migrate plotting_wrapper.py
+- rl
+  - utils: try_policy(model, env, n_episodes)
+  - classic: q learning, dynamic programming, MC, TD-lambda
+- new classes
+  - (?h) FileDatasetManager
+  - (?h) DataFrameWrapper
+  - (?h) Plotting wrapper 2
+- (5h) migrate code from https://www.kaggle.com/abhishek/approaching-almost-any-nlp-problem-on-kaggle/
+- (2h) sentdex code migration: sqlite wrapper
+- (?h) migrate code from Coursera Kaggle course
+- ml automation
+  - (?h) get_good_weights(model, data, hyp_settings, acc_threshold)
+  - (?h) get_good_model(data, data_format="numeric")
+  - (?h) get_feature_importances(data)
+  - (?h) evaluation report
+  - (?h) plot_patterns for hyperparameters
+  - (?h) Experiment Manager
+  - (?h) Hyperparameter plan
+  - (?h) NN Plots (ie histograms of weights, histograms of weights by layer)
