@@ -43,6 +43,9 @@
   - (10m) myallclose
 - data wrangling helpers
   - (5m) migrate ld2dl, dl2ld, ...
+- full tuple array library
+  - (3h) point to batch, batch to list of points, (concat 2 batches), (shape), list_wrap, list_unwrap
+  - (8h) DataSet library TODOs (slicing returns a DataSet, rename as DataArrayTuple, handle tuple of lists of arrays, save to hdf5)
 
 Done
 
