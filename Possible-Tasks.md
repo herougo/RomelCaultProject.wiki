@@ -32,7 +32,7 @@
 - (?h) migrate code from Coursera Kaggle course
 - ml automation
   - (?h) get_good_weights(model, data, hyp_settings, acc_threshold)
-  - (?h) get_good_model(data, data_format="numeric")
+  - (?h) get_good_model(data, data_format="numeric") # enumerate over possible models and choose the best
   - (?h) get_feature_importances(data)
   - (?h) evaluation report
   - (?h) plot_patterns for hyperparameters
