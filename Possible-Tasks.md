@@ -1,3 +1,5 @@
+# Open
+
 - models
   - squeezenet, u-net, vggnet, deep q learning
 - datasets
@@ -8,21 +10,16 @@
   - (10m) mp4 video file path to iterable of images
   - (5m) display an image with 1 or 3 colour channels using pyplot
 - various
-  - (1-3h) plot Matplotlib live
+  - (1-3h) plot Matplotlib live (without lagging in Jupyter)
 - nltk utils
   - (1h) is_synonym(word1, word2)
   - (30m) is_a(word1, word2) # ie "dog" is a "animal"
-  - (?h) migrate corpus datasets
+  - (?h) migrate corpus datasets into a parsed format
 - evaluation metrics
   - (10m) categorical accuracy of 1 output
 
-Henri
-- (?h) migrate from reusable.py, toreuse.py
-  - get_closest_points, DataSet, HyperparameterSearcher, 
-  - myconcat, myshuffle, myshape, mysample, mysplit, myadd, myminus
-  - messy_get_item, fix_keras_shape, stream_len, fake_data
-  - to_one_hot
-- (5m) migrate plotting_wrapper.py
+# Henri
+
 - rl
   - utils: try_policy(model, env, n_episodes)
   - classic: q learning, dynamic programming, MC, TD-lambda
@@ -42,3 +39,16 @@ Henri
   - (?h) Experiment Manager
   - (?h) Hyperparameter plan
   - (?h) NN Plots (ie histograms of weights, histograms of weights by layer)
+- pytest helpers
+  - (10m) myallclose
+- data wrangling helpers
+  - (5m) migrate ld2dl, dl2ld, ...
+
+Done
+
+- (?h) migrate from reusable.py, toreuse.py
+  - get_closest_points, DataSet, HyperparameterSearcher, 
+  - myconcat, myshuffle, myshape, mysample, mysplit, myadd, myminus
+  - messy_get_item, fix_keras_shape, stream_len, fake_data
+  - to_one_hot
+- (5m) migrate plotting_wrapper.py
