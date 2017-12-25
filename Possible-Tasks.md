@@ -23,6 +23,7 @@
 - rl
   - utils: try_policy(model, env, n_episodes)
   - classic: q learning, dynamic programming, MC, TD-lambda
+  - tensorforce migration
 - new classes
   - (?h) FileDatasetManager
   - (?h) DataFrameWrapper
