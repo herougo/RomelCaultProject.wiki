@@ -32,6 +32,8 @@
 - (2h) sentdex code migration: sqlite wrapper
 - (?h) migrate code from Coursera Kaggle course
 - ml automation
+  - (?h) autosklearn and TPOT wrappers
+  - (?h) try_model(algorithm_name_str, dataset_name_str)?
   - (?h) get_good_weights(model, data, hyp_settings, acc_threshold)
   - (?h) get_good_model(data, data_format="numeric") # enumerate over possible models and choose the best
   - (?h) get_feature_importances(data)
