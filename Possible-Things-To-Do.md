@@ -6,6 +6,7 @@
   - mnist, cifar10, cifar100
 - Flask
   - (3h) system which can display images which can be clicked on and send the click information back to the python code
+    - start with https://github.com/llSourcell/how_to_deploy_a_keras_model_to_production
 - image utils
   - (10m) mp4 video file path to iterable of images
   - (5m) display an image with 1 or 3 colour channels using pyplot
