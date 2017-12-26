@@ -18,6 +18,10 @@
   - (?h) migrate corpus datasets into a parsed format
 - evaluation metrics
   - (10m) categorical accuracy of 1 output
+- web scraping
+  - (1h) reddit crawler (adapt from sentdex tutorial https://pythonprogramming.net/streaming-python-reddit-api-wrapper-praw-tutorial/)
+  - (1h) imgur crawler
+  - (?h) scrapy crawler system
 
 # Henri
 
