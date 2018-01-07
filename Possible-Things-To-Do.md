@@ -22,6 +22,11 @@
   - (1h) reddit crawler (adapt from sentdex tutorial https://pythonprogramming.net/streaming-python-reddit-api-wrapper-praw-tutorial/)
   - (1h) imgur crawler
   - (?h) scrapy crawler system
+- algorithm migration/implementation
+  - (20m) random walk
+  - (20m) hill climbing
+  - (1h) genetic
+  - (?h) tree search (eg. chess)
 
 # Henri
 
