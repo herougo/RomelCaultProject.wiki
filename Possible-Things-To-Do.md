@@ -26,7 +26,7 @@
   - (20m) random walk
   - (20m) hill climbing
   - (1h) genetic
-  - (?h) tree search (eg. chess)
+  - (?h) tree search with callback objects (eg. chess)
 
 # Henri
 
