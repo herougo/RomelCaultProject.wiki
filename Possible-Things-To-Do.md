@@ -27,6 +27,9 @@
   - (20m) hill climbing
   - (1h) genetic
   - (?h) tree search with callback objects (eg. chess)
+  - theorem provers
+    - (?h) FOL theorem prover
+    - (?h) predicate logic prover
 
 # Henri
 
