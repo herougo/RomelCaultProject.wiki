@@ -30,6 +30,7 @@
   - theorem provers
     - (?h) FOL theorem prover
     - (?h) predicate logic prover
+- pandas-profiling wrapper
 
 # Henri
 
