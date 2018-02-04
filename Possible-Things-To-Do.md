@@ -1,3 +1,27 @@
+# Possible Projects
+
+Easy
+
+- Image Classification by finetuning a pretrained network
+- (Albert) Kaggle dataset (eg. Pokemon, movie dialogue, song lyrics, hearthstone cards)
+- (Albert) Using the tensorflow GAN API to generate images
+- Connect Four AI with  Alpha-Beta pruning
+- Tetris with genetic algorithms
+
+Medium
+
+- Predicting the next word (can be used to generate sentences)
+- (Albert) Image Segmentation (ie labeling pixels) using U-Net
+- (Albert) Sentdex Chatbot tutorial
+- Deep Q Learning for Atari games
+- (Albert) Machine Translation
+
+Advanced
+- Image Captioning
+- (Albert) Deep Learning Chatbot from Scratch
+- (Albert) Question Answering
+- Connect Four with AlphaGo approaches
+
 # Open
 
 - models
