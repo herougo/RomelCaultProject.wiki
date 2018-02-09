@@ -10,8 +10,8 @@
 
   - Look at "Fine-tuning the top layers of a a pre-trained network" in https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html
   - copy the code and change the code to use softmax and categorical crossentropy
-  - use a wrapper class for the code
-  - ...
+  - use a wrapper class for the code (ie VGGFinetune with .fit, .predict methods)
+  - prepare an image dataset using ImageDataGenerator
 
 - GAN API
   - look at: https://github.com/tensorflow/tensorflow/tree/master/tensorflow/contrib/gan
