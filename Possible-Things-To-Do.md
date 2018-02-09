@@ -1,3 +1,22 @@
+# Full Descriptions
+
+- word prediction
+  - (1h) tokenizer code (convert text to a list of tokens) - wrapper around NLTK's tokenizer
+  - (2h) vectorizer and word embedding code (convert a vocab word to an integer - wrapper around gensim and Word2Vec
+  - (3h) understand Keras and create a simple Sequential model with: LSTM (hidden size 200), LSTM (hidden size 200), Dense (hidden size 100) wrapped in a TimeDistributed layer.
+  - (1h) dataset generator - with the text, the generator should be an iterator of (x, y) tuples where x and y are numpy arrays
+
+- image classification
+
+  - Look at "Fine-tuning the top layers of a a pre-trained network" in https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html
+  - copy the code and change the code to use softmax and categorical crossentropy
+  - use a wrapper class for the code
+  - ...
+
+- GAN API
+  - look at: https://github.com/tensorflow/tensorflow/tree/master/tensorflow/contrib/gan
+  - prepare an image dataset using ImageDataGenerator
+
 # Possible Projects
 
 Easy
