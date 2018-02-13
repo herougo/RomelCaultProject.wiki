@@ -36,7 +36,7 @@ Medium
 - (Albert) Machine Translation
 
 Advanced
-- Image Captioning
+- Image Captioning MS Coco
 - (Albert) Deep Learning Chatbot from Scratch
 - (Albert) Question Answering
 - Connect Four with AlphaGo approaches
