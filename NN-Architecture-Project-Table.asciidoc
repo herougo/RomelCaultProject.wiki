@@ -1,2 +1,0 @@
-architecture paper | dataset name and link | paper benchmarks | pseudocode | resource links | notes
------------------- | --------------------- | ---------------- | ---------- | -------------- | -----
