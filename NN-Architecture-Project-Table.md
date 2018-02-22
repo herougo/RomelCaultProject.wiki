@@ -17,7 +17,7 @@ Want to do a side project, but you're not sure which one? Choose one from this l
 | problem | difficulty | architecture paper | dataset name and link | paper benchmarks | resource links | notes |
 | - | - | - | - | - | - | - |
 | Audio Recognition | medium | Convolutional Neural Networks for Small-footprint Keyword Spotting | | | [tutorial](https://www.tensorflow.org/tutorials/audio_recognition) | "quick to train" |
-| AlphaGo Zero for Connect Four | hard | (easy to find) | | | | [full explanation article](https://medium.com/applied-data-science/how-to-build-your-own-alphazero-ai-using-python-and-keras-7f664945c188) [referenced code](https://github.com/AppliedDataSciencePartners/DeepReinforcementLearning
+| AlphaGo Zero for Connect Four | hard | (easy to find) | | | [full explanation article](https://medium.com/applied-data-science/how-to-build-your-own-alphazero-ai-using-python-and-keras-7f664945c188) [referenced code](https://github.com/AppliedDataSciencePartners/DeepReinforcementLearning) |
 notes) |
 | image generation | | | | | | |
 | image segmentation | | | | | | |
