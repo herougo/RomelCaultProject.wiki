@@ -6,25 +6,25 @@ Want to do a side project, but you're not sure which one? Choose one from this l
 
 - everything you need to do the project is included in the information provided
 
-| problem | difficulty | architecture paper | dataset name and link | paper benchmarks | pseudocode | resource links | notes |
-| - | - | - | - | - | - | - | - |
-| | | | | | | | |
+| problem | difficulty | architecture paper | dataset name and link | paper benchmarks | resource links | notes |
+| - | - | - | - | - | - | - |
+| | | | | | | |
 
 # Plan in Progress
 
 - certain details are being worked out before full understanding/implementation is possible
 
-| problem | difficulty | architecture paper | dataset name and link | paper benchmarks | pseudocode | resource links | notes |
-| - | - | - | - | - | - | - | - |
-| Audio Recognition | medium | Convolutional Neural Networks for Small-footprint Keyword Spotting | | | | [tutorial](https://www.tensorflow.org/tutorials/audio_recognition) | "quick to train" |
-| AlphaGo Zero for Connect Four | hard | (easy to find) | | | | | [full explanation article](https://medium.com/applied-data-science/how-to-build-your-own-alphazero-ai-using-python-and-keras-7f664945c188)<br>[referenced code](https://github.com/AppliedDataSciencePartners/DeepReinforcementLearning
+| problem | difficulty | architecture paper | dataset name and link | paper benchmarks | resource links | notes |
+| - | - | - | - | - | - | - |
+| Audio Recognition | medium | Convolutional Neural Networks for Small-footprint Keyword Spotting | | | [tutorial](https://www.tensorflow.org/tutorials/audio_recognition) | "quick to train" |
+| AlphaGo Zero for Connect Four | hard | (easy to find) | | | | [full explanation article](https://medium.com/applied-data-science/how-to-build-your-own-alphazero-ai-using-python-and-keras-7f664945c188)<br>[referenced code](https://github.com/AppliedDataSciencePartners/DeepReinforcementLearning
 notes) |
-| image generation | | | | | | | |
-| image segmentation | | | | | | | |
-| image classification | | | | | | | |
-| machine translation | hard | | | | | | seq2seq |
-| image captioning | hard | | | | | | |
-| | | | | | | | |
+| image generation | | | | | | |
+| image segmentation | | | | | | |
+| image classification | | | | | | |
+| machine translation | hard | | | | | seq2seq |
+| image captioning | hard | | | | | |
+| | | | | | | |
 
 
 
