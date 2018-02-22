@@ -1,12 +1,18 @@
-8 columns
+Welcome to the list of NN side projects!
+
+Want to do a side project, but you're not sure which one? Choose one from this list and it should give you everything you need to get started. These plans are meant to give you a good model that is fast to train. Background in neural networks and a NN framework is assumed.
 
 # Complete Plan
+
+- everything you need to do the project is included in the information provided
 
 | problem | difficulty | architecture paper | dataset name and link | paper benchmarks | pseudocode | resource links | notes |
 | ------- | ---------- | ------------------ | --------------------- | ---------------- | ---------- | -------------- | ----- |
 | | | | | | | | |
 
 # Plan in Progress
+
+- certain details are being worked out before full understanding/implementation is possible
 
 | problem | difficulty | architecture paper | dataset name and link | paper benchmarks | pseudocode | resource links | notes |
 | ------- | ---------- | ------------------ | --------------------- | ---------------- | ---------- | -------------- | ----- |
@@ -18,3 +24,7 @@
 | machine translation | hard | seq2seq  | | | | | |
 | image caption | hard | | | | | | |
 | | | | | | | | |
+
+
+8 columns
+
