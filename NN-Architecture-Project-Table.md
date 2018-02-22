@@ -6,19 +6,20 @@ Want to do a side project, but you're not sure which one? Choose one from this l
 
 - everything you need to do the project is included in the information provided
 
-problem |
----------- | ------
-difficulty | 
-architecture paper | 
-dataset name and link |
-paper benchmarks |
-pseudocode |
-resource links |
-notes | 
+| problem | difficulty | architecture paper | dataset name and link | paper benchmarks | pseudocode | resource links | notes |
+| - | - | - | - | - | - | - | - |
+| | | | | | | | |
 
 # Plan in Progress
 
 - certain details are being worked out before full understanding/implementation is possible
+
+| problem | difficulty | architecture paper | dataset name and link | paper benchmarks | pseudocode | resource links | notes |
+| - | - | - | - | - | - | - | - |
+| Audio Recognition | | | | | | | |
+| Audio Recognition | | | | | | | |
+| Audio Recognition | | | | | | | |
+
 
 Audio Recognition
 
