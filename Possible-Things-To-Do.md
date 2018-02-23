@@ -41,6 +41,22 @@ Advanced
 - (Albert) Question Answering
 - Connect Four with AlphaGo approaches
 
+# Other Possible Tasks
+
+image tracing
+image completion
+image resizing
+image denoising
+segmementation
+pose estimation
+facial recognition
+
+parse trees
+POS tagging
+relationship extraction
+coreference resolution
+dependency parsing
+
 # Open
 
 - models
@@ -108,6 +124,7 @@ Advanced
 - full tuple array library
   - (3h) point to batch, batch to list of points, (concat 2 batches), (shape), list_wrap, list_unwrap
   - (8h) DataSet library TODOs (slicing returns a DataSet, rename as DataArrayTuple, handle tuple of lists of arrays, save to hdf5)
+- relation extraction library (maybe FRED?)
 
 Done
 
