@@ -75,6 +75,7 @@ AGI benchmarks
 - mini world of bits (a bunch of computer interaction tasks)
 - Raven's Progressive Matrices
 - English pseudocode to code (oneshot code translation)
+  - has applications to CS education and code generation
 
 # Open
 
