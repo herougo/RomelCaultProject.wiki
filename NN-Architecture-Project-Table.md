@@ -23,7 +23,7 @@ notes) |
 | image segmentation | | | | | | |
 | image classification | | | | | | |
 | machine translation | hard | | | | | seq2seq |
-| image captioning | hard | | | | | |
+| image captioning | hard | Show, Attend, and Tell? | | | | |
 | | | | | | | |
 
 
