@@ -47,6 +47,7 @@ Advanced
   - squeezenet, u-net, vggnet, deep q learning
 - datasets
   - mnist, cifar10, cifar100
+  - 6 Facebook, Maluuba, MS COCO, ImageNet, CelebA
 - Flask
   - (3h) system which can display images which can be clicked on and send the click information back to the python code
     - start with https://github.com/llSourcell/how_to_deploy_a_keras_model_to_production
