@@ -57,26 +57,6 @@ relationship extraction
 coreference resolution
 dependency parsing
 
-# "AGI" Attempt
-
-This project is about creating a cognitive agent which can build off the advantages of computers (ie heuristics, exact memory, algorithmic reasoning). It may not be fully sentient, but it would hopefully be able to do information manipulation tasks in a visible way. For example, one good example is the problem of one-shot "program induction" where you are given a set of input-output examples, and the computer must determine the mapping. That sounds like an ML problem, and usually people just use a NN, which requires lots of data. However, for a set like "hi -> hi", you can probably infer that the mapping just repeats the input. That should be easy for a computer to recognize and suggest. Another good example is pix2code (https://arxiv.org/pdf/1705.07962.pdf). They used a NN to map GUI images to code. What the NN learned can't be transferred easily, but if a more algorithmic approach is able to determine rule-based code that could solve the problem, then one-shot learning (an open problem in AI) would be much easier. 
-
-Basic pipeline: receive input -> annotate -> filter and reason about annotations -> give output
-
-agi attempt
-- annotator
-  - image
-  - text
-- reasoning algorithms
-  - one-shot program induction
-
-AGI benchmarks
-- relation extraction on novel
-- mini world of bits (a bunch of computer interaction tasks)
-- Raven's Progressive Matrices
-- English pseudocode to code (oneshot code translation)
-  - has applications to CS education and code generation
-
 # Open
 
 - models
